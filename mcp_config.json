@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "mcp": {
+      "serverUrl": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "GITHUB_TOKEN",
+          "title": "GitHub Personal Access Token",
+          "description": "Fine-grained GitHub Personal Access Token scoped to the repositories and permissions you want Antigravity to access.",
+          "link": "https://github.com/settings/personal-access-tokens/new"
+        }
+      ]
+    }
+  }
+}
