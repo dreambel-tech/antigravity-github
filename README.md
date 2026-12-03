@@ -15,7 +15,7 @@ After installation:
 1. Create a **Fine-Grained Personal Access Token** at `https://github.com/settings/personal-access-tokens/new`.
    - Select only the repositories you want Antigravity to access.
    - Grant least-privilege permissions (for example, *Read-only* on **Contents**, **Metadata**, **Pull requests**, **Issues**, and **Actions**; add *Read and write* only if you want Antigravity to create issues/PRs after your confirmation).
-2. In Antigravity, open **Customizations → Installed → GitHub**, toggle the plugin on, and paste your `GITHUB_TOKEN` when prompted.
+2. In Antigravity, open **Customizations → Installed → GitHub (Community)**, toggle the plugin on, and paste your `GITHUB_TOKEN` when prompted.
 
 ### Optional: Read-Only Mode
 
@@ -47,7 +47,7 @@ To enforce strict server-side read-only access regardless of token scopes, add t
 
 | Component | Description |
 | --- | --- |
-| **MCP Server (`github_mcp`)** | Connects to GitHub's official hosted Streamable HTTP MCP server (`https://api.githubcopilot.com/mcp/`) using a user-supplied Fine-Grained PAT. |
+| **MCP Server (`github-community_mcp`)** | Connects to GitHub's official hosted Streamable HTTP MCP server (`https://api.githubcopilot.com/mcp/`) using a user-supplied Fine-Grained PAT. |
 | **Skill (`/github`)** | Guides PR review, issue triage, cross-repo code search, GitHub Actions CI debugging, and safe mutation practices. |
 | **Rules (`rules/AGENTS.md`)** | Requires explicit confirmation before any public or mutating GitHub action, defends against prompt injection from untrusted issue/PR text, and forbids echoing tokens or secrets. |
 

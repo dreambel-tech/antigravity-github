@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "github",
-  "displayName": "GitHub",
-  "version": "1.0.0",
+  "name": "github-community",
+  "displayName": "GitHub (Community)",
+  "version": "1.0.1",
   "description": "Community plugin for GitHub: inspect repositories, pull requests, issues, code search, releases, and GitHub Actions runs via GitHub's official remote MCP server.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

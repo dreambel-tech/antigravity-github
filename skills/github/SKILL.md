@@ -9,7 +9,7 @@ description: >-
 
 # GitHub Integration
 
-Use the bundled **`github_mcp`** server (`https://api.githubcopilot.com/mcp/`, authenticated via Fine-Grained Personal Access Token) to interact with GitHub repositories, issues, pull requests, and workflows.
+Use the bundled **`github-community_mcp`** server (`https://api.githubcopilot.com/mcp/`, authenticated via Fine-Grained Personal Access Token) to interact with GitHub repositories, issues, pull requests, and workflows.
 
 ## Workflows
 
